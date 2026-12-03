@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .container{
+            display: flex;
+            justify-content: center;
+        }
+        .a{
+            height: 300px;
+            width: 500px;
+        }
+        .child1{
+            background-color: red;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content:center;
+        }
+        p{
+            align-self: flex-start;
+            
+           
+        }
+        .child2{
+            background-color: rgb(44, 247, 44);
+        }
+        .child3{
+            background-color: blue;
+        }
+        .grand1{
+            background-color: rgb(44, 247, 44);
+            height: 50px;
+            width: 150px;
+        }
+        .grand2{
+            background-color: blue;
+            height: 50px;
+            width: 150px;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <div class="a child1"><p>1</p>
+            <div class="grand1">1a</div>
+            <div class="grand2">1b</div>
+        </div>
+        <div class="a child2">2</div>
+        <div class="a child3">3</div>
+    </div>
+</body>
+</html>

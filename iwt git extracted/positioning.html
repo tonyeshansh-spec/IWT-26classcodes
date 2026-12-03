@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            height: 200px;
+            width: 540px;
+            background-color: aqua;
+            border: 5px solid green;
+            padding: 10px;
+            /* margin: 20px; */
+            /* margin: auto; */
+            
+            
+
+
+        }
+
+        .b1 {
+            box-sizing: border-box;
+            margin-bottom: 30px;
+            overflow: auto;
+            position: relative; /* default = static */
+            left: 50px;
+        }
+
+        .b2 {
+            box-sizing: content-box;
+            margin-top: 20px;
+            position: fixed;
+            right: 0px;
+            bottom: 0px;
+            /* if margins come togater, the smaller value collapses and max value applies. */
+        }
+    </style>
+</head>
+<body>
+    <div class="box b1">box 1</div>
+    <div class="box b2">box 2</div>
+</body>
+</html>
