@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+</head>
+<body>
+
+    <a href="#main-content">Skip to Main Content</a>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <h2>Accessible Student Portal</h2>
+
+        <img src="college.jpg"
+             alt="Main building of Chitkara University"
+             width="300">
+    </header>
+
+    <hr>
+
+    <nav aria-label="Main Navigation">
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#announcements">Announcements</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main id="main-content" tabindex="-1">
+
+        <section id="dashboard">
+            <h2>Student Dashboard</h2>
+
+            <p><strong>Name:</strong> Eshansh Tony</p>
+            <p><strong>Roll Number:</strong> 2610990842</p>
+            <p><strong>Department:</strong> CSE</p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <ul>
+                <li>Introduction to Web Technologies</li>
+                <li>Programming in C</li>
+                <li>Engineering Mathematics</li>
+                <li>Linux Fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="announcements">
+            <h2>Announcements</h2>
+
+            <article>
+                <h3>Practical Examination</h3>
+                <p>Students should complete their practical files.</p>
+            </article>
+        </section>
+
+        <section id="feedback">
+            <h2>Accessible Feedback Form</h2>
+
+            <p>All fields marked with (*) are required.</p>
+
+            <form onsubmit="showMessage(); return false;"
+                  onreset="clearMessage();">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name (*):</label>
+                    <input type="text" id="name" name="name"
+                           autocomplete="name" required>
+                    <br><br>
+
+                    <label for="email">Email Address (*):</label>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required
+                           aria-describedby="email-help">
+
+                    <p id="email-help">
+                        Enter a valid email address.
+                    </p>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend>Feedback Information</legend>
+
+                    <label for="category">Category (*):</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select Category</option>
+                        <option>Academic</option>
+                        <option>Accessibility</option>
+                        <option>Infrastructure</option>
+                        <option>Other</option>
+                    </select>
+                    <br><br>
+
+                    <label for="message">Your Feedback (*):</label>
+                    <br>
+                    <textarea id="message" name="message"
+                              rows="4" cols="40"
+                              required></textarea>
+                    <br><br>
+
+                    <input type="checkbox" id="confirm"
+                           name="confirm" required>
+                    <label for="confirm">
+                        I confirm that my information is correct. (*)
+                    </label>
+
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+            <p id="response" role="status" aria-live="polite"></p>
+
+        </section>
+
+        <aside>
+            <h2>Student Support</h2>
+            <a href="https://www.chitkara.edu.in/">
+                Visit Chitkara University Website
+            </a>
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Created by: Eshansh Tony</p>
+        <p>Roll Number: 2610990842</p>
+        <p>&copy; 2026 Student Portal</p>
+
+        <a href="#main-content">Back to Main Content</a>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("response").textContent =
+                "Thank you! Your feedback has been accepted in this demo.";
+        }
+
+        function clearMessage() {
+            document.getElementById("response").textContent = "";
+        }
+    </script>
+
+</body>
+</html>

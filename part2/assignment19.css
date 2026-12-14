@@ -1,0 +1,27 @@
+body { font-family: Arial, sans-serif; margin: 0; } 
+
+#header { background: #b3122d; color: white; text-align: center; 
+
+          padding: 10px; } 
+
+#header h1 { color: white; margin: 0 0 8px; } 
+
+.nav { list-style: none; margin: 0; padding: 0; } 
+
+.nav li { display: inline; margin-right: 15px; } 
+
+.nav a { color: white; text-decoration: none; } 
+
+img { display: block; max-width: 100%; height: auto; } 
+
+.content { max-width: 800px; margin: 0 auto; padding: 15px; } 
+
+.boxes { display: flex; gap: 10px; } 
+
+.box { flex: 1; height: 80px; background: #eee; text-align: center; 
+
+       line-height: 80px; } 
+
+.note { color: #b3122d; } 
+
+footer { text-align: center; padding: 10px; background: #eee; } 

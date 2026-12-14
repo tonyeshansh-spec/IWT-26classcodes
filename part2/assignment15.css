@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+}
+
+header {
+    background-color: maroon;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 10px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+/* Pseudo-Classes */
+
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: red;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+button:active {
+    background-color: red;
+}
+
+input {
+    padding: 8px;
+    border: 2px solid gray;
+}
+
+input:focus {
+    background-color: lightyellow;
+    border-color: blue;
+    outline: 2px solid blue;
+}
+
+li:first-child {
+    font-weight: bold;
+}
+
+li:last-child {
+    color: darkred;
+}
+
+li:nth-child(even) {
+    background-color: lightgray;
+}
+
+/* Pseudo-Elements */
+
+h2::before {
+    content: "★ ";
+    color: orange;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background-color: darkblue;
+    margin-top: 5px;
+}
+
+.intro::first-letter {
+    font-size: 32px;
+    color: maroon;
+    font-weight: bold;
+}
+
+.intro::first-line {
+    font-weight: bold;
+}
+
+.notice::before {
+    content: "Notice: ";
+    color: red;
+    font-weight: bold;
+}
+
+.completed::after {
+    content: " ✓ Completed";
+    color: green;
+    font-weight: bold;
+}
+
+::selection {
+    background-color: yellow;
+    color: black;
+}
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,67 @@
+/* Mobile first: base styles for phones */ 
+
+* { box-sizing: border-box; } 
+
+html { font-size: 100%; } 
+
+body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; } 
+
+header { background: #b3122d; color: #fff; padding: 0.8em 1em; } 
+
+header h1 { margin: 0 0 0.4em; font-size: 1.5rem; } 
+
+nav a { color: #fff; margin-right: 0.8em; font-size: 0.9rem; } 
+
+.hero { height: 30vh; display: flex; align-items: center; justify-content: 
+
+    center; 
+
+        background: linear-gradient(135deg, #333, #b3122d); color: #fff; 
+
+        text-align: center; padding: 0 5vw; } 
+
+.hero h2 { font-size: 6vw; } 
+
+.layout { padding: 1em; } 
+
+article { border-bottom: 1px solid #ddd; padding: 0.5em 0; } 
+
+aside { background: #f1f1f1; padding: 1em; margin-top: 1em; } 
+
+footer { background: #333; color: #fff; text-align: center; padding: 1em; } 
+
+  
+
+/* Tablet: 768px and above */ 
+
+@media (min-width: 768px) { 
+
+  .hero { height: 40vh; } 
+
+  .hero h2 { font-size: 4vw; } 
+
+  main { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; } 
+
+  article { border: 1px solid #ddd; padding: 1em; } 
+
+} 
+
+  
+
+/* Desktop: 1024px and above */ 
+
+@media (min-width: 1024px) { 
+
+  header { display: flex; justify-content: space-between; align-items: center; } 
+
+  header h1 { margin: 0; } 
+
+  .layout { display: flex; gap: 2em; max-width: 1100px; margin: 0 auto; } 
+
+  main { flex: 3; } 
+
+  aside { flex: 1; align-self: flex-start; margin-top: 0; } 
+
+  .hero h2 { font-size: 3rem; } 
+
+} 

@@ -1,0 +1,37 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #fff8f0; } 
+
+header { background: #b3122d; color: #fff; text-align: center; padding: 10px; } 
+
+header h1 { margin: 0; } 
+
+.tabs { display: flex; justify-content: space-around; list-style: none; 
+
+        padding: 10px; margin: 0; background: #333; color: #fff; } 
+
+.menu { 
+
+  display: flex; 
+
+  flex-direction: row;          /* direction */ 
+
+  flex-wrap: wrap;              /* wrapping */ 
+
+  justify-content: center;      /* main-axis alignment */ 
+
+  align-items: stretch;         /* cross-axis alignment */ 
+
+  gap: 16px;                    /* spacing */ 
+
+  padding: 20px; 
+
+} 
+
+.item { flex: 1 1 260px; max-width: 300px; background: #fff; padding: 14px; 
+
+        border-radius: 8px; box-shadow: 0 1px 5px #bbb; display: flex; 
+
+        flex-direction: column; justify-content: space-between; } 
+
+.item h2 { margin: 0 0 6px; color: #b3122d; } 
+
+.item span { align-self: flex-end; font-weight: bold; color: #1a8a3a; } 

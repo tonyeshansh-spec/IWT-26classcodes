@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <h2>Student Portal</h2>
+        <p>Welcome to your academic dashboard.</p>
+    </header>
+
+    <hr>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a> |
+        <a href="#courses">My Courses</a> |
+        <a href="#announcements">Announcements</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Student Dashboard</h2>
+
+            <fieldset>
+                <legend>Student Profile</legend>
+
+                <p><strong>Name:</strong> Eshansh Tony</p>
+                <p><strong>Roll Number:</strong> 2610990842</p>
+                <p><strong>Department:</strong> CSE</p>
+                <p><strong>Semester:</strong> 1</p>
+            </fieldset>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>Introduction to Web Technologies</li>
+                <li>Programming in C</li>
+                <li>Engineering Mathematics</li>
+                <li>Linux Fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="announcements">
+            <h2>Announcements</h2>
+
+            <article>
+                <h3>Upcoming Practical Examination</h3>
+                <p>Students should complete their practical files.</p>
+            </article>
+
+            <article>
+                <h3>Technical Workshop</h3>
+                <p>Students are encouraged to participate in
+                   the upcoming technical workshop.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+            <p>Please share your feedback with us.</p>
+
+            <form onsubmit="showMessage(); return false;"
+                  onreset="clearMessage();">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+                <br><br>
+
+                <label for="category">Feedback Category:</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Academic</option>
+                    <option>Infrastructure</option>
+                    <option>Student Services</option>
+                    <option>Other</option>
+                </select>
+                <br><br>
+
+                <label for="message">Your Feedback:</label>
+                <br>
+                <textarea id="message" rows="4" cols="40"
+                          placeholder="Enter your feedback"
+                          required></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+
+            <p id="response" role="status"></p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Created by: Eshansh Tony</p>
+        <p>Roll Number: 2610990842</p>
+        <p>&copy; 2026 Student Portal</p>
+
+        <a href="#dashboard">Back to Dashboard</a>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("response").textContent =
+                "Thank you! Your feedback has been received in this demo.";
+        }
+
+        function clearMessage() {
+            document.getElementById("response").textContent = "";
+        }
+    </script>
+
+</body>
+</html>
